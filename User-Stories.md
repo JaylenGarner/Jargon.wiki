@@ -20,23 +20,27 @@
 
 ## Logout
 
-- As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+- As a logged-in user, I want to log out via an easy-to-find log-out button on the navigation bar.
     - While on any page of the site:
         - I can log out of my account and be redirected to the splash page.
             - So that I can easily log out to keep my information secure.
 
-## Server
+## Demo User
+- As a registered user, I would like a button on both the signup and login pages that allow me to visit the site as a guest. 
+    - I want to be able to click on Demo User button to log me in and allow me access as a normal user so that I can test and navigate the sites' features without needing to stop and enter credentials
 
-- As a user that has just logged in, I want to be redirected to my most recently used server. `/servers/:serverId`
+## Server
+- As a user that has just logged in, I want to be redirected to Direct Messages `/`
+    - I want to be able to see all text conversations with other users
+    - I want to be able to search for a user to initiate a conversation with them. 
+
+- As a user that has just logged in, I want to be able to see and select a server that I created or pertain to
     - I want to be able to see all text conversations within a text channel.
-        - I want to be able to see who posts on a text channel and what time they posted
-        - I want to be able to see who replied to a message in the text channel
+        - I want to be able to see who posts on a text channel
         - I want to be able to scroll up and down to see past posts in a channel
     - I want to be able to post to any channel that is a part of the server.
-    - I want to be able to delete my posts.
     - I want to be able to see who is in the server.
-        - And be able to see who is online and offline.
-    - I want to be able to see what voice and text channels exist within the server.
+    - I want to be able to see what text channels exist within the server.
 - As a user that is logged in, I want to be to create a public server when I’m on `/servers/create`
     - I want to be able to add/delete/edit text and voice channels.
     - I want to be able to add and remove users from the server.
@@ -46,26 +50,16 @@
 
 ## Channels
 
-- As a user who is logged in and created the server (server owner), I want to be able create channels when I am on `/servers/:serverId/channels/create`
-- As a user who is logged in and authorized to be in the server, I want to see all the channels available within the server. `/insertroute`
-    - I want to be able to click and a channel and see all of the posts made to that specific channel.
-    - I want to be able to add and delete my posts in every channel.
-    - I want to be able to see who posted on a channel and when it was posted.
-
-## Friends
-
-- As a logged in user, I want to be able to add/delete friends by accepting or denying friend requests. `/insertroute`
-    - I want to be able to add a friend based on their unique identifier like a username or code
-    - I want to be able to see a list of all of my friends who I have added and have added me back.
-    - I want to be able to see when my friends are online or offline.
-    - I want my friends to be able to see when I am online or offline.
+- As a user who is logged in and created the server (server owner), I want to be able create channels when I am on `/api/channels/create`
+- As a user who is logged in and authorized to be on the server, I want to see all the channels available within the server. `/api/channels/${channelId}`
+    - I want to be able to click on a channel and see all of the posts made to that specific channel.
+    - I want to be able to add my posts in every channel.
+    - I want to be able to see who posted on a channel. 
 
 ## Messages
 
-- As a logged in user, I want to be able to direct message anyone on my friends list and see all of my direct messages when im on `/direct-messages`
-    - I want to be able to see a list of conversation I have ongoing.
-    - When i am on `/direct-messages/create`, I want to be able to create a new direct message with someone on my friends list.
+- As a logged-in user, I want to be able to direct message anyone on my friends list and see all of my direct messages when im on `/direct-messages`
+    - I want to be able to see a list of conversations I have ongoing.
+    - When I am on `/direct-messages/create`, I want to be able to create a new direct message with someone
         - Only friends who are in the conversation can see the conversation.
-    - I want to be able to delete private messages.
-    - I want my private conversation to exist outside of and a part from a server.
-    - I want to be able to see timestamps of when messages are sent and received.
+    - I want my private conversation to exist outside of and apart from a server.
