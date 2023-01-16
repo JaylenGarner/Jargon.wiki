@@ -9,7 +9,7 @@
 
 ## Log in
 
-- As a registered and unregistered user, I want to be able to log in to the website via a log-in form.
+- As a registered user, I want to be able to log in to the website via a log-in form.
     - When I'm on the `/login` page:
         - I would like to be able to enter my username or email and password.
         - I would like the site to log me in upon successful completion of the log-in form.
